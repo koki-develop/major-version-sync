@@ -13,7 +13,7 @@
         "@biomejs/biome": "1.8.3",
         "@types/bun": "1.1.6",
         "@types/semver": "7.5.8",
-        "@vercel/ncc": "0.38.1",
+        "@vercel/ncc": "0.45.1",
         "husky": "9.1.4",
         "lint-staged": "15.2.8",
         "typescript": "5.5.4",
@@ -122,7 +122,7 @@
 
     "@types/ws": ["@types/ws@8.5.12", "", { "dependencies": { "@types/node": "*" } }, "sha512-3tPRkv1EtkDpzlgyKyI8pGsGZAGPEaXeu0DOj5DI25Ja91bdAYddYHbADRYVrZMRbfW+1l5YwXVDKohDJNQxkQ=="],
 
-    "@vercel/ncc": ["@vercel/ncc@0.38.1", "", { "bin": { "ncc": "dist/ncc/cli.js" } }, "sha512-IBBb+iI2NLu4VQn3Vwldyi2QwaXt5+hTyh58ggAMoCGE6DJmPvwL3KPBWcJl1m9LYPChBLE980Jw+CS4Wokqxw=="],
+    "@vercel/ncc": ["@vercel/ncc@0.45.1", "", { "bin": { "ncc": "dist/ncc/cli.js" } }, "sha512-hLLY3cTTbbTWDp2s358gihg7ALksYsd+CmwEC1vweK78kL4M30VZg5Uwqw9y0LwZmF0Awtbt/7ZQI54gWja9Ug=="],
 
     "@vitest/expect": ["@vitest/expect@4.1.12", "", { "dependencies": { "@standard-schema/spec": "^1.1.0", "@types/chai": "^5.2.2", "@vitest/spy": "4.1.12", "@vitest/utils": "4.1.12", "chai": "^6.2.2", "tinyrainbow": "^3.1.0" } }, "sha512-vFlTt+YEu9WBpNjdGayNmlMVzrWPi1+sv853/7t2FU7hpO5gAFBKHzQmkCq5Xjpr+evegF2994LQT3hF3mRlqQ=="],
 
